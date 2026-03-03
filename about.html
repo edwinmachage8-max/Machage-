@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us - Tanzania Tours</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+}
+
+nav{
+    background:linear-gradient(to right,#004aad,#007bff);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity:0;}
+    to {opacity:1;}
+}
+
+@keyframes slideUp {
+    from {transform:translateY(50px); opacity:0;}
+    to {transform:translateY(0); opacity:1;}
+}
+
+.section{
+    padding:80px 20px;
+    text-align:center;
+    animation:slideUp 1.5s ease forwards;
+}
+
+h1{
+    margin-bottom:20px;
+    animation:fadeIn 2s ease forwards;
+}
+
+p{
+    font-size:16px;
+    line-height:1.6;
+    max-width:600px;
+    margin:auto;
+    animation:fadeIn 2.5s ease forwards;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div>Tanzania Tours</div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</nav>
+
+<section class="section">
+<h1>About Us</h1>
+<p>
+Tanzania Tours provides unforgettable safari experiences across Serengeti, Ngorongoro, Mount Kilimanjaro, and Zanzibar.
+We focus on safety, comfort, and creating memories that last a lifetime.
+</p>
+</section>
+
+</body>
+</html>

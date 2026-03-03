@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tanzania Tours - Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+}
+
+/* NAVIGATION */
+nav{
+    background:linear-gradient(to right,#004aad,#007bff);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1544989164-31dc3c645987') no-repeat center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+/* ANIMATION */
+@keyframes fadeSlideUp {
+    from {
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to {
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero-text{
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    border-radius:10px;
+    animation:fadeSlideUp 1.5s ease forwards;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.btn{
+    padding:10px 20px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin:5px;
+}
+
+/* SECTION */
+.section{
+    padding:60px;
+    text-align:center;
+    animation:fadeSlideUp 1.5s ease forwards;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:280px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    animation:fadeSlideUp 1.5s ease forwards;
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+    nav ul{
+        flex-direction:column;
+    }
+    nav ul li{
+        margin:10px 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div>Tanzania Tours</div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Discover Tanzania</h1>
+        <p>Experience unforgettable safaris and stunning landscapes</p>
+        <a href="contact.html" class="btn">Book Safari</a>
+    </div>
+</section>
+
+<section class="section">
+<h2>Top Destinations</h2>
+<div class="cards">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <h3>Zanzibar</h3>
+        <p>White sand beaches and crystal clear water.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801">
+        <h3>Ngorongoro</h3>
+        <p>Unforgettable wildlife safaris.</p>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+        <h3>Lake Manyara</h3>
+        <p>Beautiful landscapes and wildlife.</p>
+    </div>
+</div>
+</section>
+
+</body>
+</html>
